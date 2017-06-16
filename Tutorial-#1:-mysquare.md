@@ -1,1 +1,1 @@
-Tutorial #1 - mysquare
+Tutorial #1: mysquare
