@@ -19,3 +19,5 @@ It will create a folder called `gr-tuto` with several subfolders: apps, cmake, d
 * lib: C++ code
 * grc: GRC/XML files
 * python: containing the... ...Python code
+
+Please start with one of the exercises available in the menu on the right :simple_smile:
