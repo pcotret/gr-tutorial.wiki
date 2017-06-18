@@ -35,3 +35,13 @@ Editing swig/tuto_swig.i...
 Adding file 'grc/tuto_square_in_cpp.xml'...
 Editing grc/CMakeLists.txt...
 ```
+Modify `lib/square_in_cpp_impl.cc` with your favourite text editor.
+
+The private constructor:
+```C++
+mysquare_impl::mysquare_impl()
+      : gr::block("mysquare",
+              gr::io_signature::make(1,1,sizeof(float)), // Number and type of inputs
+              gr::io_signature::make(1,1,sizeof(float))) // Number and type of inputs
+    {}
+```
