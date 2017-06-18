@@ -4,13 +4,12 @@ First, let's create a module `ex2`:
 ```bash
 gr_modtool newmod ex2
 ```
-Go in this directory (`cd gr-ex2`) and create a block called `mymultiply`:
+Go in this directory (`cd gr-ex2`) and create a block called `mymultiply` (see Exercise #1 to give the right answers):
 ```bash
 gr_modtool add mymultiply
 ```
-(see Exercise #1 to give the right answers)
 
-Modify `lib/square_in_cpp_impl.cc` with your favourite text editor.
+Modify `lib/mymultiply_impl.cc` with your favourite text editor.
 
 The private constructor defines number and types of inputs and outputs:
 ```C++
