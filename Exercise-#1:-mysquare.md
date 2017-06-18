@@ -114,3 +114,5 @@ make
 sudo make install
 sudo ldconfig
 ```
+
+If everything goes fine, your module and its blocks are added in GNURadio! 
