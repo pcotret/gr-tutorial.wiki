@@ -20,4 +20,4 @@ It will create a folder called `gr-tuto` with several subfolders: apps, cmake, d
 * grc: GRC/XML files
 * python: containing the... ...Python code
 
-Please start with one of the exercises available in the menu on the right 😄 
+Please start with one of the exercises available in the menu on the right 😉 
