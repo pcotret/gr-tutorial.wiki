@@ -101,5 +101,6 @@ We need to define inputs/outputs from the GNURadio point of view. In GRC, it wil
     <nports>1</nports>
   </source>
 </block>
-
 ```
+* In this tutorial, there is no parameter. The related code has been deleted.
+* As you can see, both input and output are configured as single float ports.
