@@ -5,3 +5,33 @@ First, let's create a module `ex1`:
 ```bash
 gr_modtool newmod ex1
 ```
+Go in this directory (`cd gr-ex1`) and create a block called `mysquare`:
+```bash
+gr_modtool add mysquare
+```
+
+We are asked for several things:
+```bash
+GNU Radio module name identified: tuto
+('sink', 'source', 'sync', 'decimator', 'interpolator', 'general', 'tagged_stream', 'hier', 'noblock')
+Enter block type: general
+Language (python/cpp): cpp
+Language: C++
+Block/code identifier: mysquare
+Enter valid argument list, including default arguments: 
+Add Python QA code? [Y/n] n
+Add C++ QA code? [Y/n] n
+```
+* **Enter block type:** choose general.
+* **Language (python/cpp):** the language used to implement the block. Choose C++.
+* **Enter valid argument list, including default arguments:** no need for arguments at this step.
+* **QA codes:** these are template codes needed for tests. We don't need it in this tutorial.
+Several files are generated:
+```bash
+Adding file 'lib/square_in_cpp_impl.h'...
+Adding file 'lib/square_in_cpp_impl.cc'...
+Adding file 'include/tuto/square_in_cpp.h'...
+Editing swig/tuto_swig.i...
+Adding file 'grc/tuto_square_in_cpp.xml'...
+Editing grc/CMakeLists.txt...
+```
