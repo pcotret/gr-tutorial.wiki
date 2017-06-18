@@ -76,3 +76,7 @@ int mysquare_impl::general_work (int noutput_items,
       return noutput_items;
     }
 ```
+
+The block is (almost) ready to be compiled !
+
+We need to define inputs/outputs from the GNURadio point of view. In GRC, it will create a block with the right number of I/Os with the right type. Open `grc/ex1_mysquare.xml`:
