@@ -118,7 +118,7 @@ sudo ldconfig
 If everything goes fine, your module and its blocks are added in GNURadio! 
 ![ex1_grc.png](https://raw.githubusercontent.com/pcotret/gr-tutorial/master/files/img/ex1_grc.png)
 
-You can now create a new GRC with your first custom block :)
+You can now create a new GRC with your first custom block :sunglasses: 
 ![ex1_plot.png](https://raw.githubusercontent.com/pcotret/gr-tutorial/master/files/img/ex1_plot.png)
 
-This is the end of exercise #1. You will find the solution with all files and an example at: https://github.com/pcotret/gr-tutorial/tree/master/files/gr-ex1
+**This is the end of exercise #1. You will find the solution with all files and an example at: https://github.com/pcotret/gr-tutorial/tree/master/files/gr-ex1**
