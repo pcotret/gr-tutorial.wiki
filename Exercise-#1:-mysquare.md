@@ -37,11 +37,19 @@ Editing grc/CMakeLists.txt...
 ```
 Modify `lib/square_in_cpp_impl.cc` with your favourite text editor.
 
-The private constructor:
+The private constructor defines number and types of inputs and outputs:
 ```C++
 mysquare_impl::mysquare_impl()
       : gr::block("mysquare",
               gr::io_signature::make(1,1,sizeof(float)), // Number and type of inputs
               gr::io_signature::make(1,1,sizeof(float))) // Number and type of inputs
     {}
+```
+
+The forecast function defines the relationship between the number of inputs and outputs. In this tutorial, the number is fixed without correlation between inputs and outputs:
+```C++
+void mysquare_impl::forecast (int noutput_items, gr_vector_int &ninput_items_required)
+{
+    ninput_items_required[0] = noutput_items;
+}
 ```
