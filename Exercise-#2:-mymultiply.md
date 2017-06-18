@@ -20,3 +20,29 @@ mymultiply_impl::mymultiply_impl()
 {}
 ```
 As you can see, there's only one difference in the first call to `make`: it is because we have two inputs now.
+
+Then, the forecast function is similar to exercise #1.
+
+Finally, the `general_work` function:
+```C++
+ int mymultiply_impl::general_work (int noutput_items,
+                       gr_vector_int &ninput_items,
+                       gr_vector_const_void_star &input_items,
+                       gr_vector_void_star &output_items)
+    {
+      const float *in1 = (const float *) input_items[0];
+      const float *in2 = (const float *) input_items[1];
+      float *out = (float *) output_items[0];
+
+      // Do <+signal processing+>
+      for(int i = 0; i < noutput_items; i++) {
+        out[i] = in1[i] * in2[i];
+      }
+      // Tell runtime system how many input items we consumed on
+      // each input stream.
+      consume_each (noutput_items);
+
+      // Tell runtime system how many output items we produced.
+      return noutput_items;
+}
+```
