@@ -103,6 +103,22 @@ We need to define inputs/outputs from the GNURadio point of view. In GRC, it wil
 ```
 * In this tutorial, there is no parameter. The related code has been deleted.
 * As you can see, both input and output are configured as single float ports.
+* This syntax works only because all inputs have the same type.
+
+If we have multiple inputs from different types, the XML looks like:
+```xml
+  <sink>
+    <name>in1</name>
+    <type>float</type>
+  </sink>
+  <sink>
+    <name>in2</name>
+    <type>float</type>
+  </sink>
+</block>
+```
+* One sink for each input (both `float` here).
+* No need to specify `nports` here.
 
 The classic compilation flow come afterwards:
 ```bash
