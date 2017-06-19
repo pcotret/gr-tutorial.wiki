@@ -104,6 +104,7 @@ We need to define inputs/outputs from the GNURadio point of view. In GRC, it wil
 * In this tutorial, there is no parameter. The related code has been deleted.
 * As you can see, both input and output are configured as single float ports.
 * This syntax works only because all inputs have the same type.
+* It will parse the C++ code to know which input comes first.
 
 If we have multiple inputs from different types, the XML looks like:
 ```xml
@@ -119,6 +120,7 @@ If we have multiple inputs from different types, the XML looks like:
 ```
 * One sink for each input (both `float` here).
 * No need to specify `nports` here.
+* Maybe a bit safier has the order of inputs in the GRC diagram will be related to the XML file.
 
 The classic compilation flow come afterwards:
 ```bash
