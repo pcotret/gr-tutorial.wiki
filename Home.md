@@ -5,8 +5,10 @@ This tutorial will present several custom blocks. Each one will be an exercise:
 * **myadd:** 3-input, 1-output. The output is the sum of inputs.
 * ***_python:** same thing for those three blocks in Python.
 
-# Todo list
-* Add a script to install **all** packages needed to make GNURadio stuff.
+# List of packages to be installed
+```bash
+sudo apt install pkg-config doxygen swig cmake build-essential gnuradio gr-osmosdr gqrx-sdr rtl-sdr librtlsdr* hackrf libhackrf*
+```
 
 # Creation of an OTT (Out-Of-Tree) module
 Basically, an OTT module is a component that doesn't exist in a default GNURadio installation. It can be your own blocks or blocks made by someone else, downloaded from the web. A GNURadio module is a kind of library: it contains a list of blocks that can be used in a GRC schematic.
