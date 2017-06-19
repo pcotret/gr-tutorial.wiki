@@ -46,3 +46,7 @@ Finally, the `general_work` function:
       return noutput_items;
 }
 ```
+
+Going through details, you should get something similar to this at the end:
+![ex2_grc](https://raw.githubusercontent.com/pcotret/gr-tutorial/master/files/img/ex2_grc.png)
+![ex2_plot](https://raw.githubusercontent.com/pcotret/gr-tutorial/master/files/img/ex2_plot.png)
