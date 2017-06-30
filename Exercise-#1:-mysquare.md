@@ -45,7 +45,8 @@ mysquare_impl::mysquare_impl()
     {}
 ```
 
-The forecast function defines the relationship between the number of inputs and outputs. In this tutorial, the number is fixed without correlation between inputs and outputs:
+The forecast function defines the relationship between the number of inputs and outputs. When you create something different from a general block, you won't have to do it.
+In this tutorial, the number is fixed without correlation between inputs and outputs:
 ```C++
 void mysquare_impl::forecast (int noutput_items, gr_vector_int &ninput_items_required)
 {
