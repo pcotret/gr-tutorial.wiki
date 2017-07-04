@@ -3,7 +3,7 @@ This tutorial will present several custom blocks. Each one will be an exercise:
 * **mysquare:** 1-input, 1-output. Performing a simple square operation.
 * **mymultiply:** 2-input, 1-output. The output is the product of both inputs.
 * **myadd:** 3-input, 1-output. The output is the sum of inputs.
-* ***_python:** same thing for those three blocks in Python.
+* ***on the road to Python:** solution for the first exercise, in Python.
 
 # List of packages to be installed
 ```bash
