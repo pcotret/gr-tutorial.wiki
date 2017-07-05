@@ -7,7 +7,7 @@ This tutorial will present several custom blocks. Each one will be an exercise:
 
 # List of packages to be installed
 ```bash
-sudo apt install pkg-config doxygen swig cmake build-essential gnuradio gr-osmosdr gqrx-sdr rtl-sdr librtlsdr* hackrf libhackrf*
+sudo apt install pkg-config doxygen swig cmake build-essential gnuradio gr-osmosdr gqrx-sdr rtl-sdr librtlsdr* hackrf libhackrf* uhd-host
 ```
 
 # Creation of an OTT (Out-Of-Tree) module
